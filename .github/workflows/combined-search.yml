@@ -1,0 +1,43 @@
+name: Check combined searching
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'app/src/main/kotlin/com/hippo/ehviewer/search/**'
+      - 'app/src/main/kotlin/com/hippo/ehviewer/ui/search/**'
+      - 'app/src/main/kotlin/com/hippo/ehviewer/ui/screen/CombinedSearch*.kt'
+      - 'app/src/main/kotlin/com/hippo/ehviewer/ui/screen/GalleryListScreen.kt'
+      - 'app/src/main/kotlin/com/hippo/ehviewer/client/data/ListUrlBuilder.kt'
+      - 'app/src/test/kotlin/com/hippo/ehviewer/search/**'
+      - '.github/workflows/combined-search.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: layout-${{ github.sha }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-java@v6.1.0
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: android-actions/setup-android@v4.0.4
+        with:
+          packages: 'platform-tools platforms;android-37.2 build-tools;37.0.0'
+      - uses: gradle/actions/setup-gradle@v6.4.1
+      - name: Check search expressions, saved names and tag previews
+        env:
+          JAVA_TOOL_OPTIONS: -Drobolectric.dependency.repo.url=https://repo.maven.apache.org/maven2
+        run: ./gradlew :app:testDefaultDebugUnitTest --tests '*SearchExpressionTest' --tests '*GalleryDialogUiTest.longTagKeepsItsFullTextInAScrollablePreview' spotlessCheck --no-configuration-cache --max-workers=2 -Pkotlin.compiler.execution.strategy=in-process
+      - name: Check database schema and saved search compatibility
+        run: |
+          # The v1.17.45 tree and QuickSearch blob also match the previous v1.17.27 baseline.
+          test "$(git rev-parse HEAD:core/data/schemas)" = '9de2d06819899c982a202e1061c235053d36b177'
+          test "$(git rev-parse HEAD:core/data/src/commonMain/kotlin/com/ehviewer/core/database/model/QuickSearch.kt)" = 'f6037768681c149ea6f55277aed73f9521ac21eb'
+          test -z "$(git status --porcelain --untracked-files=all -- core/data/schemas core/data/src/commonMain/kotlin/com/ehviewer/core/database/model/QuickSearch.kt)"

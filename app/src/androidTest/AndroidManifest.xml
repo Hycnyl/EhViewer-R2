@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <provider
+            android:name="com.hippo.ehviewer.spider.SpiderInfoTestProvider"
+            android:authorities="com.hippo.ehviewer.test.spiderinfo"
+            android:exported="true" />
+    </application>
+</manifest>

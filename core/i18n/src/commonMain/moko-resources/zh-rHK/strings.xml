@@ -1,0 +1,837 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright 2016 Hippo Seven
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+
+<resources>
+
+    <!-- Theme -->
+
+    <string name="homepage">主頁</string>
+    <string name="subscription">訂閲</string>
+    <string name="whats_hot">熱門</string>
+    <string name="favourite">收藏</string>
+    <string name="history">歷史</string>
+    <string name="downloads">下載</string>
+    <string name="settings">設定</string>
+
+    <string name="username">用户名</string>
+    <string name="password">密碼</string>
+
+    <string name="sign_in">登錄</string>
+    <string name="register">註冊</string>
+    <string name="sign_in_via_webview">通過網頁登錄</string>
+    <string name="sign_in_first">請先登錄</string>
+
+    <string name="text_is_empty">文本為空</string>
+    <string name="waring">警告</string>
+
+    <string name="invalid_download_location">下載路徑無法使用，請在設定中重新選擇。</string>
+
+    <string name="clipboard_gallery_url_snack_message">剪切板裏有畫廊鏈接</string>
+    <string name="clipboard_gallery_url_snack_action">查看</string>
+
+    <string name="error_timeout">超時</string>
+    <string name="error_unknown_host">未知主機</string>
+    <string name="error_redirection">太多重定向</string>
+    <string name="error_socket">網絡錯誤</string>
+    <string name="error_unknown">奇怪的錯誤</string>
+    <string name="error_cant_find_activity">找不到相應的應用</string>
+    <string name="error_cannot_parse_the_url">無法解析鏈接</string>
+    <string name="error_decoding_failed">解碼失敗</string>
+    <string name="error_reading_failed">讀取失敗</string>
+    <string name="error_out_of_range">越界</string>
+    <string name="error_parse_error">解析失敗</string>
+    <string name="error_509">圖片配額已用盡</string>
+    <string name="error_invalid_url">無效鏈接</string>
+    <string name="error_get_ptoken_error">獲取 pToken 錯誤</string>
+    <string name="error_cant_save_image">無法保存圖片</string>
+    <string name="error_invalid_number">非法數字</string>
+
+    <string name="app_waring">本應用中內容來自互聯網，部分內容可能對您的生理及心理造成難以恢復的傷害。本應用作者不會對由本應用造成的任何後果負責。\n\n未成年人應在監護人指導下使用本應用。</string>
+    <string name="error_username_cannot_empty">用户名不可為空</string>
+    <string name="error_password_cannot_empty">密碼不可為空</string>
+    <string name="guest_mode">跳過登錄</string>
+    <string name="sign_in_failed">登錄失敗</string>
+    <string name="sign_in_failed_tip">若持續出錯，請嘗試“%s”。</string>
+    <string name="get_it">知道了</string>
+
+    <!-- Gallery List -->
+    <string name="gallery_list_search_bar_hint_exhentai">搜尋 ExHentai</string>
+    <string name="gallery_list_search_bar_hint_e_hentai">搜尋 E-Hentai</string>
+    <string name="gallery_list_search_bar_open_gallery">打開畫廊</string>
+    <string name="gallery_list_empty_hit">什麼都沒有找到</string>
+    <string name="gallery_list_empty_hit_subscription">請到「設定 → EH → 我的標籤」訂閱標籤</string>
+
+    <string name="keyword_search">關鍵字搜尋</string>
+    <string name="image_search">圖片搜尋</string>
+
+    <string name="search_image">圖片搜尋</string>
+
+    <string name="search_sh">已刪除</string>
+    <string name="search_sto">有種子</string>
+    <string name="search_sr">最低評分</string>
+    <string name="search_sp_to">到</string>
+    <string name="search_sf">禁用排除項：</string>
+    <string name="search_sfl">語言</string>
+    <string name="search_sfu">上傳者</string>
+    <string name="search_sft">標籤</string>
+
+    <string name="select_image">選擇圖片</string>
+    <string name="select_image_first">請先選擇圖片</string>
+
+    <string name="add_to_favourites">收藏</string>
+    <string name="remove_from_favourites">移除收藏</string>
+
+    <string name="delete_downloads">刪除下載</string>
+
+    <string name="quick_search">快速搜尋</string>
+    <string name="quick_search_tip">點擊“+”來添加快速搜尋</string>
+    <string name="add_quick_search_dialog_title">添加快速搜尋</string>
+    <string name="name_is_empty">名稱為空</string>
+    <string name="delete">刪除</string>
+    <string name="add_quick_search_tip">畫廊列表的狀態將被保存為快速搜尋。如果你想保存搜尋面板的狀態，請先執行搜尋。</string>
+    <string name="readme">讀我</string>
+    <string name="image_search_not_quick_search">無法添加圖片搜尋為快速搜尋</string>
+    <string name="duplicate_quick_search">已存在相同的快速搜尋，名稱為“%s”。</string>
+    <string name="duplicate_name">已存在相同名稱</string>
+
+    <string name="go_to_hint">第 %1$d 頁，共 %2$d 頁</string>
+
+    <!-- search_min_rating -->
+    <string name="star_2">2 星</string>
+    <string name="star_3">3 星</string>
+    <string name="star_4">4 星</string>
+    <string name="star_5">5 星</string>
+
+    <!-- Gallery detail -->
+    <string name="download">下載</string>
+    <string name="read">閲讀</string>
+    <string name="favored_times">\u2665 %d</string>
+    <string name="rating_text">%1$s (%2$.2f, %3$d)</string>
+    <string name="torrent_count">種子 (%d)</string>
+    <string name="share">分享</string>
+    <string name="rate">評分</string>
+    <string name="similar_gallery">相似畫廊</string>
+    <string name="search_cover">搜尋封面</string>
+    <string name="no_tags">暫無標籤</string>
+    <string name="no_comments">暫無評論</string>
+    <string name="no_more_comments">已顯示所有評論</string>
+    <string name="more_comment">查看更多評論</string>
+    <string name="refresh">重新整理</string>
+    <string name="open_in_other_app">在其他應用中打開</string>
+    <string name="rate_successfully">評分成功</string>
+    <string name="rate_failed">評分失敗</string>
+    <string name="no_torrents">沒有種子</string>
+    <string name="torrents">種子</string>
+    <string name="not_favorited">未收藏</string>
+    <string name="add_favorites_dialog_title">添加收藏</string>
+    <string name="add_to_favorite_success">已添加至收藏</string>
+    <string name="remove_from_favorite_success">已移除收藏</string>
+    <string name="add_to_favorite_failure">添加收藏失敗</string>
+    <string name="remove_from_favorite_failure">移除收藏失敗</string>
+    <string name="filter_the_uploader">遮蔽上傳者“%s”？</string>
+    <string name="filter_the_tag">遮蔽標籤“%s”？</string>
+    <string name="filter_added">已新增遮蔽項</string>
+
+    <!-- Rating -->
+    <string name="rating10">根本把持不住</string>
+    <string name="rating9">好極了</string>
+    <string name="rating8">很棒</string>
+    <string name="rating7">不錯</string>
+    <string name="rating6">還行</string>
+    <string name="rating5">一般般</string>
+    <string name="rating4">不行</string>
+    <string name="rating3">糟糕</string>
+    <string name="rating2">瞎眼</string>
+    <string name="rating1">快要窒息了</string>
+    <string name="rating0">…</string>
+
+    <!-- Gallery Info -->
+    <string name="gallery_info">畫廊信息</string>
+    <string name="copied_to_clipboard">已複製到剪貼簿</string>
+    <string name="key_gid">Gid</string>
+    <string name="key_token">Token</string>
+    <string name="key_url">鏈接</string>
+    <string name="key_title">標題</string>
+    <string name="key_title_jpn">日文標題</string>
+    <string name="key_thumb">縮略圖</string>
+    <string name="key_category">分類</string>
+    <string name="key_uploader">上傳者</string>
+    <string name="key_posted">上傳時間</string>
+    <string name="key_parent">父畫廊</string>
+    <string name="key_visible">可見性</string>
+    <string name="key_language">語言</string>
+    <string name="key_pages">頁數</string>
+    <string name="key_size">大小</string>
+    <string name="key_favorite_count">收藏次數</string>
+    <string name="key_favorited">雲端收藏</string>
+    <string name="key_rating_count">評價次數</string>
+    <string name="key_rating">評分</string>
+    <string name="key_torrents">種子個數</string>
+    <string name="key_torrent_url">種子</string>
+
+    <!-- Gallery Comments -->
+    <string name="gallery_comments">畫廊評論</string>
+    <string name="comment_successfully">評論成功</string>
+    <string name="comment_failed">評論失敗</string>
+    <string name="copy_comment_text">複製評論文字</string>
+    <string name="edit_comment">修改評論</string>
+    <string name="edit_comment_successfully">評論已被修改</string>
+    <string name="edit_comment_failed">修改評論失敗</string>
+    <string name="vote_up">深表贊同</string>
+    <string name="cancel_vote_up">不再深表贊同</string>
+    <string name="vote_down">垃圾評論</string>
+    <string name="cancel_vote_down">不是垃圾評論</string>
+    <string name="vote_up_successfully">已深表贊同</string>
+    <string name="cancel_vote_up_successfully">已不再深表贊同</string>
+    <string name="vote_down_successfully">已欽定為垃圾評論</string>
+    <string name="cancel_vote_down_successfully">已不再欽定為垃圾評論</string>
+    <string name="vote_failed">投票失敗</string>
+    <string name="check_vote_status">查看投票情況</string>
+    <string name="click_more_comments">點擊加載更多評論</string>
+    <string name="last_edited">上次修改時間：%s</string>
+
+    <!-- Gallery Previews -->
+    <string name="go_to">跳頁</string>
+
+    <!-- Download -->
+    <string name="scene_download_title">下載 - %s</string>
+    <string name="no_download_info">這裏是下載項目</string>
+    <string name="download_state_none">未啟動</string>
+    <string name="download_state_wait">等待中</string>
+    <string name="download_state_downloading">下載中</string>
+    <string name="download_state_downloaded">已下載</string>
+    <string name="download_state_failed">失敗</string>
+    <string name="download_state_failed_2">%d 未完成</string>
+    <string name="download_state_finish">已完成</string>
+    <string name="stat_509_alert_title">509 警告</string>
+    <string name="stat_509_alert_text">圖片配額已用盡。請停止下載，休息一下。</string>
+    <string name="stat_download_done_title">下載結束</string>
+    <string name="stat_download_done_text_succeeded">%d 項下載成功</string>
+    <string name="stat_download_done_text_failed">%d 項下載失敗</string>
+    <string name="stat_download_done_text_mix">%1$d 項下載成功，%2$d 項下載失敗</string>
+    <string name="stat_download_done_line_succeeded">下載成功：%s</string>
+    <string name="stat_download_done_line_failed">下載失敗：%s</string>
+    <string name="download_remove_dialog_title">移除下載項目</string>
+    <string name="download_remove_dialog_message">從下載清單移除 %s ？</string>
+    <string name="download_remove_dialog_message_2">從下載清單移除 %d 項？</string>
+    <string name="download_remove_dialog_check_text">刪除圖片文件</string>
+    <string name="stat_download_action_stop_all">全部停止</string>
+    <string name="default_download_label_name">預設</string>
+    <string name="download_move_dialog_title">移動</string>
+    <string name="download_labels">下載篩選</string>
+    <string name="download_start_all">全部開始</string>
+    <string name="download_stop_all">全部停止</string>
+    <string name="download_reset_reading_progress">重置阅读进度</string>
+    <string name="reset_reading_progress_message">重置所有已下载画廊的阅读进度？</string>
+    <string name="download_service_label">EhViewer 下載服務</string>
+    <string name="download_speed_text">%s</string>
+    <string name="download_speed_text_2">%1$s，剩餘 %2$s</string>
+    <string name="remember_download_label">記住下載標籤</string>
+    <string name="default_download_label">預設下載標籤</string>
+    <string name="added_to_download_list">已添加至下載清單</string>
+
+    <!-- Download label -->
+    <string name="add">添加</string>
+    <string name="new_label_title">新標籤</string>
+    <string name="label_text_is_empty">標籤文本為空</string>
+    <string name="label_text_is_invalid">“預設”是無效標籤</string>
+    <string name="label_text_exist">標籤已存在</string>
+    <string name="rename_label_title">重命名標籤</string>
+
+    <!-- History -->
+    <string name="no_history">這裏是閲讀歷史</string>
+    <string name="clear_all">全部清除</string>
+    <string name="clear_all_history">清除所有閲讀歷史？</string>
+
+    <!-- Filter -->
+    <string name="filter">屏蔽畫廊</string>
+    <string name="filter_title">標題</string>
+    <string name="filter_uploader">上傳者</string>
+    <string name="filter_tag">標籤</string>
+    <string name="filter_tag_namespace">標籤組</string>
+    <string name="delete_filter">刪除屏蔽項“%s”？</string>
+    <string name="add_filter">添加屏蔽項</string>
+    <string name="show_definition">查看定義</string>
+    <string name="filter_text">屏蔽項文本</string>
+    <string name="filter_tip">該屏蔽系統會在 EHentai 網站屏蔽系統的基礎上繼續屏蔽畫廊。\n\n標題屏蔽項：排除標題含有該關鍵字的畫廊。\n\n上傳者屏蔽項：排除該上傳者上傳的畫廊。\n\n標籤屏蔽項：排除包含該標籤的畫廊，這會使獲取畫廊列表花費更多時間。\n\n標籤組屏蔽項：排除包含該標籤組的畫廊，這會使獲取畫廊列表花費更多時間。</string>
+
+    <!-- Set Security -->
+
+    <!-- UConfig Activity -->
+    <string name="u_config">EHentai 設定</string>
+    <string name="apply_tip">點擊右上角的對勾來保存設定</string>
+
+    <!-- My Tags Activity -->
+    <string name="my_tags">我的標籤</string>
+
+    <!-- Hosts Activity -->
+
+    <!-- Gallery Activity -->
+    <string name="share_image">分享圖片</string>
+    <string name="image_saved">圖片已保存至 %s</string>
+
+    <!-- Settings -->
+    <string name="settings_eh">EH</string>
+    <string name="settings_theme">主題</string>
+    <string name="settings_eh_sign_out">退出登錄</string>
+    <string name="settings_eh_identity_cookies_signed">身份 Cookie 可用於登錄該賬號。&lt;br&gt;&lt;b&gt;注意數據安全&lt;/b&gt;</string>
+    <string name="settings_eh_identity_cookies_guest">未登錄</string>
+    <string name="settings_u_config">EHentai 設定</string>
+    <string name="settings_u_config_summary">EHentai 網站上的設定</string>
+    <string name="settings_my_tags">我的標籤</string>
+    <string name="settings_my_tags_summary">EHentai 網站上的我的標籤</string>
+    <string name="settings_eh_gallery_site">畫廊站點</string>
+    <string name="settings_eh_launch_page">啟動頁</string>
+    <string name="settings_eh_list_mode">畫廊列表檢視</string>
+    <string name="settings_eh_list_mode_detail">詳情</string>
+    <string name="settings_eh_list_mode_thumb">縮略圖</string>
+    <string name="settings_eh_detail_size">詳情卡片寬度</string>
+    <string name="settings_eh_detail_size_long">闊</string>
+    <string name="settings_eh_detail_size_short">窄</string>
+    <string name="settings_eh_thumb_columns">縮略圖列數</string>
+    <string name="settings_eh_show_jpn_title">顯示日文標題</string>
+    <string name="settings_eh_show_jpn_title_summary">需同時在 EHentai 網站設定中啟用 Japanese Title</string>
+    <string name="settings_eh_show_gallery_pages">顯示畫廊頁數</string>
+    <string name="settings_eh_show_gallery_pages_summary">在畫廊列表中顯示頁數</string>
+    <string name="settings_eh_show_tag_translations">顯示標籤翻譯</string>
+    <string name="settings_eh_show_tag_translations_summary">顯示翻譯後的標籤而非原始文字（需花費時間來下載數據文件）</string>
+    <string name="settings_eh_tag_translations_source">補充翻譯（由 EhTagTranslation 提供）</string>
+    <string name="settings_eh_tag_translations_source_url">https://github.com/EhTagTranslation/Editor/wiki</string>
+    <string name="settings_eh_filter">屏蔽畫廊</string>
+    <string name="settings_eh_filter_summary">根據標題、上傳者、標籤屏蔽畫廊</string>
+
+    <string name="settings_read_volume_page">使用音量鍵翻頁</string>
+
+    <string name="settings_download">下載</string>
+    <string name="settings_download_download_location">下載路徑</string>
+    <string name="settings_download_cant_get_download_location">無法獲取下載路徑</string>
+    <string name="settings_download_concurrency">下載線程數</string>
+    <string name="settings_download_concurrency_summary">最多同時下載 %s 張圖片</string>
+    <string name="settings_download_preload_image">預載圖片</string>
+    <string name="settings_download_preload_image_summary">向後預載 %s 張圖片</string>
+    <string name="settings_download_download_origin_image">下載原圖</string>
+    <string name="settings_download_download_origin_image_summary">注意：可能需要 GP。</string>
+    <string name="settings_download_media_scan">允許媒體掃描</string>
+    <string name="settings_download_media_scan_summary_on">請避免他人翻看你的圖庫應用</string>
+    <string name="settings_download_media_scan_summary_off">大多數圖庫應用將不會顯示下載目錄中的圖片</string>
+    <string name="settings_download_restore_download_items">恢復下載項</string>
+    <string name="settings_download_restore_download_items_summary">恢復下載目錄裏的所有下載項</string>
+    <string name="settings_download_restore_not_found">未找到可恢復下載項</string>
+    <string name="settings_download_restore_failed">恢復失敗</string>
+    <string name="settings_download_restore_successfully">成功恢復 %d 項</string>
+    <string name="settings_download_clean_redundancy">清理下載宂餘</string>
+    <string name="settings_download_clean_redundancy_summary">清理下載目錄中不在下載清單裏的圖片文件</string>
+    <string name="settings_download_clean_redundancy_no_redundancy">未發現宂餘</string>
+    <string name="settings_download_clean_redundancy_done">完成宂餘清理，共清理 %d 項</string>
+
+    <string name="settings_advanced">高級</string>
+    <string name="settings_advanced_save_parse_error_body">解析失敗時保存頁面內容</string>
+    <string name="settings_advanced_save_parse_error_body_summary">頁面內容可能含有隱私敏感信息</string>
+    <string name="settings_advanced_save_crash_log">應用崩潰時保存錯誤日誌</string>
+    <string name="settings_advanced_save_crash_log_summary">錯誤日誌可以幫助開發者修正問題</string>
+    <string name="settings_advanced_dump_logcat">導出日誌</string>
+    <string name="settings_advanced_dump_logcat_summary">保存日誌至外置存儲器</string>
+    <string name="settings_advanced_dump_logcat_failed">導出日誌失敗</string>
+    <string name="settings_advanced_dump_logcat_to">已保存日誌至 %s</string>
+    <string name="settings_advanced_read_cache_size">閱讀快取大小</string>
+    <string name="settings_advanced_app_language_title">語言</string>
+    <string name="settings_advanced_export_data">導出數據</string>
+    <string name="settings_advanced_export_data_summary">將下載清單、搜尋組合等資料儲存至外部儲存空間</string>
+    <string name="settings_advanced_export_data_to">已導出數據至 %s</string>
+    <string name="settings_advanced_export_data_failed">導出數據失敗</string>
+    <string name="settings_advanced_import_data">導入數據</string>
+    <string name="settings_advanced_import_data_summary">從外置存儲器導入數據</string>
+    <string name="settings_advanced_import_data_successfully">導入數據成功</string>
+
+    <string name="settings_about">關於</string>
+    <string name="settings_about_declaration_summary">EhViewer 與 E-Hentai.org 無任何聯繫</string>
+    <string name="settings_about_author">作者</string>
+    <string name="settings_about_latest_release">最新版本</string>
+    <string name="settings_about_source">源碼</string>
+    <string name="settings_about_version">版本號</string>
+    <string name="settings_about_check_for_updates">檢查更新</string>
+
+    <!-- ExcludedLanguagesScene -->
+
+    <string name="please_wait">請稍候</string>
+
+    <string name="cant_read_the_file">無法讀取文件</string>
+
+    <string name="app_language_system">系統語言（預設）</string>
+
+    <!-- License -->
+
+    <!-- Dir Picker-->
+
+    <!-- Favorites -->
+    <string name="cloud_favorites">雲端收藏</string>
+    <string name="local_favorites">本地收藏</string>
+    <string name="search_bar_hint">搜尋 %s</string>
+    <string name="favorites_title">%s</string>
+    <string name="favorites_title_2">%1$s - %2$s</string>
+    <string name="delete_favorites_dialog_title">刪除收藏</string>
+    <string name="delete_favorites_dialog_message">刪除 %d 項收藏？</string>
+    <string name="move_favorites_dialog_title">移動收藏</string>
+    <string name="default_favorites_collection">預設收藏夾</string>
+    <string name="let_me_select">每次詢問</string>
+    <string name="collections">收藏夾</string>
+
+    <!-- Progress Scene -->
+    <string name="error_something_wrong_happened">被玩壞了</string>
+
+    <!-- Guide -->
+
+    <!-- Readable Time -->
+    <string name="from_the_future">來自未來</string>
+    <string name="just_now">剛剛</string>
+    <string name="yesterday">昨天</string>
+    <string name="some_days_ago">%d 天前</string>
+    <string name="archive">壓縮包</string>
+    <string name="no_archives">沒有壓縮包</string>
+    <string name="download_archive_started">開始下載壓縮包</string>
+    <string name="download_archive_failure">無法下載壓縮包</string>
+    <string name="download_archive_failure_no_hath">下載壓縮包需要 H@H 客户端</string>
+    <string name="settings_privacy">隱私</string>
+    <string name="settings_privacy_secure">不允許荧幕抓取</string>
+    <string name="settings_privacy_secure_summary">啟用後，將不能截取該應用的螢幕截圖，同時，將不會在系統任務切換器中顯示該應用的內容預覽，重新啟動應用以生效此更改</string>
+    <string name="favorite_name">收藏畫廊</string>
+
+    <!-- Tachiyomi Reader Start-->
+    <string name="action_settings">設定</string>
+    <string name="action_retry">重試</string>
+    <string name="action_share">分享</string>
+    <string name="action_save">儲存</string>
+    <string name="action_save_to">儲存到&#8230;</string>
+    <string name="pref_category_general">一般</string>
+    <string name="pref_fullscreen">全螢幕</string>
+    <string name="pref_show_page_number">顯示頁碼</string>
+    <string name="pref_custom_brightness">自訂亮度</string>
+    <string name="pref_custom_color_filter">色彩濾鏡</string>
+    <string name="pref_keep_screen_on">保持螢幕恆亮</string>
+    <string name="pref_rotation_type">預設螢幕方向</string>
+    <string name="rotation_free">跟隨系統</string>
+    <string name="rotation_force_portrait">鎖定直向</string>
+    <string name="rotation_force_landscape">鎖定橫向</string>
+    <string name="pref_page_transitions">翻頁轉場動畫</string>
+    <string name="pref_color_filter_mode">濾鏡融合機制</string>
+    <string name="filter_mode_multiply">色彩增值</string>
+    <string name="filter_mode_screen">濾色</string>
+    <string name="filter_mode_overlay">覆蓋</string>
+    <string name="filter_mode_lighten">減淡/變亮</string>
+    <string name="filter_mode_darken">加深/變暗</string>
+    <string name="pref_read_with_long_tap">長按顯示</string>
+    <string name="pref_reader_theme">背景顏色</string>
+    <string name="white_background">白色</string>
+    <string name="black_background">黑色</string>
+    <string name="left_to_right_viewer">由左至右</string>
+    <string name="right_to_left_viewer">由右至左</string>
+    <string name="vertical_viewer">由上至下</string>
+    <string name="webtoon_viewer">Webtoon 模式</string>
+    <string name="pager_viewer">單頁式</string>
+    <string name="pref_image_scale_type">縮放模式</string>
+    <string name="scale_type_fit_screen">符合螢幕</string>
+    <string name="scale_type_stretch">延展</string>
+    <string name="scale_type_fit_width">符合頁寬</string>
+    <string name="scale_type_fit_height">符合頁高</string>
+    <string name="scale_type_original_size">原始大小</string>
+    <string name="scale_type_smart_fit">智慧型填充</string>
+    <string name="pref_zoom_start">縮放原點</string>
+    <string name="zoom_start_automatic">自動</string>
+    <string name="zoom_start_left">左邊</string>
+    <string name="zoom_start_right">右邊</string>
+    <string name="zoom_start_center">中間</string>
+    <string name="decode_image_error">無法載入該圖片</string>
+    <string name="download_all">全部</string>
+    <string name="custom_filter">濾鏡</string>
+    <string name="gray_background">灰色</string>
+    <string name="webtoon_side_padding_25">25%</string>
+    <string name="webtoon_side_padding_20">20%</string>
+    <string name="webtoon_side_padding_15">15%</string>
+    <string name="webtoon_side_padding_10">10%</string>
+    <string name="webtoon_side_padding_0">無</string>
+    <string name="action_menu">選單</string>
+    <string name="pref_cutout_short">使用螢幕凹口區域</string>
+    <string name="pref_webtoon_side_padding">頁緣留白</string>
+    <string name="viewer">閱讀模式</string>
+    <string name="tapping_inverted_both">全部</string>
+    <string name="tapping_inverted_vertical">垂直</string>
+    <string name="tapping_inverted_horizontal">水平</string>
+    <string name="pref_read_with_tapping_inverted">反轉輕觸區域</string>
+    <string name="vertical_plus_viewer">垂直連貫</string>
+    <string name="tapping_inverted_none">無</string>
+    <string name="pref_category_reading_mode">閱讀模式</string>
+    <string name="edge_nav">邊緣式</string>
+    <string name="kindlish_nav">Kindle 式</string>
+    <string name="l_nav">L 式</string>
+    <string name="pref_viewer_nav">輕觸區域</string>
+    <string name="right_and_left_nav">左右式</string>
+    <string name="rotation_portrait">直向</string>
+    <string name="rotation_type">螢幕方向</string>
+    <string name="nav_zone_left">左邊</string>
+    <string name="nav_zone_prev">上一頁</string>
+    <string name="nav_zone_next">下一頁</string>
+    <string name="nav_zone_right">右邊</string>
+    <string name="rotation_landscape">橫向</string>
+    <string name="automatic_background">自動</string>
+    <string name="pref_grayscale">灰階</string>
+    <string name="pref_inverted_colors">反轉</string>
+    <string name="label_default">預設</string>
+    <string name="webtoon_side_padding_5">5%</string>
+    <string name="pref_landscape_zoom">縮放橫向圖片</string>
+    <string name="pref_navigate_pan">輕觸時移動圖片</string>
+    <string name="rotation_reverse_portrait">顛倒直向</string>
+    <string name="disabled_nav">停用</string>
+    <!-- Tachiyomi Reader End-->
+    <string name="cached_export">匯出已快取頁面</string>
+    <string name="cached_export_loose">匯出圖片</string>
+    <string name="cached_export_cbz">匯出 CBZ</string>
+    <string name="cached_export_scanning">正在搜尋本機檔案，不會連線…</string>
+    <string name="cached_export_empty">目前找不到可匯出的完整頁面，不會建立下載項目或空封存檔。</string>
+    <string name="cached_export_unknown">畫廊總頁數未知。已搜尋到第 %1$d 頁對應的快取索引，可能遺漏更高頁碼；找到的最大頁碼僅代表已知下限。</string>
+    <string name="cached_export_help">本功能不可且不應取代下載，只要您仍可存取畫廊，都建議透過正常下載流程下載到本機。只有當您[收藏了畫廊+本機快取了圖片+畫廊已下架]時，才建議使用此功能從本機快取中匯出已有頁面資料。</string>
+    <string name="cached_export_progress">正在匯出已快取頁面，請勿關閉此視窗，請耐心等候。目前進度：%1$d / %2$d 個圖片檔案。</string>
+    <string name="cached_export_page_numbers">已儲存的頁碼（前 100 項）：%1$s</string>
+    <string name="cached_export_failed_pages">找到的頁面中有 %1$d 頁未能儲存。</string>
+    <string name="cached_export_error">匯出失敗：%1$s</string>
+    <string name="cached_export_active">此畫廊仍在排隊、閱讀或完成檔案寫入。請先暫停下載並關閉該畫廊的閱讀器，待作業結束後再匯出。</string>
+    <string name="cached_export_token_conflict">本機 token 紀錄有衝突，僅保留與目前畫廊身分相符的頁面 token，不會連線更新。</string>
+    <string name="cached_export_conflicts">同一頁有多種圖片格式；圖片匯出會全部保留，CBZ 則依照正常下載方式，每頁選用一個版本。</string>
+    <string name="cached_export_page_failed">%1$s：%2$s</string>
+    <string name="cached_export_source_gone">%1$s 在匯出過程中消失或無法讀取，仍會繼續處理其他頁面。</string>
+    <string name="cached_export_not_registered">檔案已儲存，但未能加入下載清單。可檢查儲存位置或重新匯出。</string>
+    <string name="cached_export_save_failed">未能儲存任何頁面，請檢查儲存空間及下載資料夾的存取權限。</string>
+    <string name="cached_export_queue_busy">此畫廊正在匯出快取，請完成或取消匯出後再開始下載；其他畫廊不受影響。</string>
+    <string name="cached_export_offline_only">此救援項目可離線閱讀，但原總頁數未知；取得可信的畫廊資訊後才能開始正常下載，以免誤報完整。</string>
+    <string name="cached_export_locations">儲存位置</string>
+    <string name="cached_export_local_badge">僅本機檔案</string>
+    <string name="cached_export_range">頁碼 %1$d–%2$d</string>
+    <string name="cached_export_scan_limit">快取搜尋上限（不是畫廊總頁數）</string>
+    <string name="cached_export_saved_pages">本次寫入頁數</string>
+    <string name="cached_export_found_pages">可用頁數</string>
+    <string name="cached_export_gallery_total">畫廊總頁數</string>
+    <string name="cached_export_unknown_value">未知</string>
+    <string name="cached_export_loose_description">建議選擇此項</string>
+    <string name="cached_export_cbz_description">有一定破壞性</string>
+    <string name="cached_export_warnings">展開或收起提示（前 %1$d 項）</string>
+    <string name="cached_export_cover_saved">封面已儲存</string>
+    <string name="cached_export_cover_unavailable">找不到本機封面快取，頁面圖片已匯出。</string>
+    <string name="cached_export_file_exists">已有同名檔案</string>
+    <string name="cached_export_overwrite">覆寫</string>
+    <string name="cached_export_skip">略過</string>
+    <string name="cached_export_remember_choice">不再詢問（僅本次匯出）</string>
+    <string name="cached_export_skipped_files">已略過 %1$d 個檔案</string>
+    <string name="cached_export_metadata_unmatched">本機 %1$s 未提供相符的總頁數資訊。</string>
+    <string name="cached_export_success">已完成快取匯出，已加入下載清單；匯出路徑為您為 EhViewer 設定的下載路徑。</string>
+    <string name="read_cache_size_custom">自訂</string>
+    <string name="read_cache_cleanup">清理閱讀快取</string>
+    <string name="read_cache_cleanup_summary">按時間或畫廊清理圖片快取</string>
+    <string name="read_cache_cleanup_by_time">按時間清理</string>
+    <string name="read_cache_cleanup_by_gallery">按畫廊清理</string>
+    <string name="read_cache_selection_menu">選取操作</string>
+    <string name="read_cache_selection_invert">反選</string>
+    <string name="read_cache_selection_cancel">取消選取</string>
+    <string name="read_cache_cleanup_date">選擇日期</string>
+    <string name="read_cache_cleanup_time">選擇時間</string>
+    <string name="read_cache_cleanup_confirm_time">清理 %1$s 之前寫入的快取圖片？</string>
+    <string name="read_cache_gallery_gid">畫廊 #%1$d</string>
+    <string name="read_cache_gallery_details">已快取 %1$d 頁 · %2$s</string>
+    <string name="read_cache_gallery_selected">已選 %1$d 部</string>
+    <string name="read_cache_gallery_confirm">清理所選 %1$d 部畫廊的頁面快取？</string>
+    <string name="read_cache_gallery_empty">暫無可識別的快取畫廊</string>
+    <string name="read_cache_sort_newest">時間 · 最新優先</string>
+    <string name="read_cache_sort_oldest">時間 · 最早優先</string>
+    <string name="read_cache_sort_title_ascending">標題 · 升序</string>
+    <string name="read_cache_sort_title_descending">標題 · 降序</string>
+    <string name="read_cache_gallery_load_failed">未能讀取快取畫廊。</string>
+    <string name="read_cache_cleanup_action">清理</string>
+    <string name="read_cache_cleanup_running">清理中…</string>
+    <string name="read_cache_cleanup_done">已清理 %1$d 項快取</string>
+    <string name="read_cache_cleanup_failed">清理失敗，請重試</string>
+    <string name="select_grouping_mode">切換篩選依據</string>
+    <string name="select_grouping_mode_custom">標籤</string>
+    <string name="select_grouping_mode_artist">作者</string>
+    <string name="gallery_info_overview">作品概覽</string>
+    <string name="gallery_info_statistics">核心數據</string>
+    <string name="gallery_info_versions">版本鏈</string>
+    <string name="gallery_info_basic">基本資訊</string>
+    <string name="gallery_info_favorites">收藏資訊</string>
+    <string name="gallery_info_resources">資源與標識</string>
+    <string name="gallery_version_first">最初版本</string>
+    <string name="gallery_version_viewed">正在查看</string>
+    <string name="gallery_version_latest">最新版本</string>
+    <string name="gallery_version_expand">展開中間版本</string>
+    <string name="gallery_version_collapse">收起中間版本</string>
+    <string name="gallery_version_incomplete">版本資訊尚未完整載入。</string>
+    <string name="gallery_version_loading">正在載入版本資訊…</string>
+    <string name="gallery_info_copy_field">複製%1$s</string>
+    <string name="gallery_version_expunged">已除名</string>
+    <string name="image_info">圖片資訊</string>
+    <string name="image_resolution">解像度：%1$d × %2$d px</string>
+    <string name="image_info_unavailable">無法讀取圖片資訊</string>
+    <string name="archive_download_options">下載選項</string>
+    <string name="image_info_format">格式</string>
+    <string name="image_info_file_size">檔案大小</string>
+    <string name="image_info_aspect_ratio">長寬比</string>
+    <string name="image_info_pixels">像素數</string>
+    <string name="image_info_page">頁碼</string>
+    <string name="image_info_orientation">顯示方向</string>
+    <string name="image_info_portrait">直向</string>
+    <string name="image_info_landscape">橫向</string>
+    <string name="image_info_square">正方形</string>
+    <string name="image_info_encoded_resolution">檔案像素</string>
+    <string name="theme_colors">主題色彩</string>
+    <string name="theme_color_dynamic">動態取色</string>
+    <string name="theme_color_presets">預設搭配</string>
+    <string name="theme_color_custom">自訂</string>
+    <string name="theme_color_wallpaper">跟隨桌布配色</string>
+    <string name="theme_color_edit">調整顏色</string>
+    <string name="theme_color_style">配色風格</string>
+    <string name="theme_color_preview">配色預覽</string>
+    <string name="theme_color_hex">顏色代碼</string>
+    <string name="theme_color_hue">色相</string>
+    <string name="theme_color_chroma">彩度</string>
+    <string name="theme_color_tone">明度</string>
+    <string name="theme_color_purple">紫色</string>
+    <string name="theme_color_blue">藍色</string>
+    <string name="theme_color_teal">青色</string>
+    <string name="theme_color_green">綠色</string>
+    <string name="theme_color_amber">琥珀色</string>
+    <string name="theme_color_orange">橙色</string>
+    <string name="theme_color_rose">玫瑰色</string>
+    <string name="theme_color_slate">灰色</string>
+    <string name="theme_style_vivid">鮮明</string>
+    <string name="theme_style_tinted">氛圍</string>
+    <string name="theme_style_soft">柔和</string>
+    <string name="theme_style_monochrome">單色</string>
+    <string name="tooltip_help">說明</string>
+    <string name="tooltip_apply">套用</string>
+    <string name="tooltip_copy">複製</string>
+    <string name="tooltip_back">返回</string>
+    <string name="tooltip_resume_dialog">恢復對話框</string>
+    <string name="tooltip_close">關閉</string>
+    <string name="tooltip_show_password">顯示密碼</string>
+    <string name="tooltip_hide_password">隱藏密碼</string>
+    <string name="tooltip_menu">導覽選單</string>
+    <string name="tooltip_clear">清除搜尋</string>
+    <string name="tooltip_reorder">拖曳排序</string>
+    <string name="tooltip_send_comment">傳送評論</string>
+    <string name="tooltip_more">更多選項</string>
+    <string name="tooltip_clear_history">清除歷史</string>
+    <string name="tooltip_list_view">列表檢視</string>
+    <string name="tooltip_cover_view">封面檢視</string>
+    <string name="tooltip_pause_download">暫停下載</string>
+    <string name="tooltip_start_download">開始下載</string>
+    <string name="tooltip_more_actions">展開操作</string>
+    <string name="tooltip_close_actions">收合操作</string>
+    <string name="tooltip_random">隨機畫廊</string>
+    <string name="tooltip_refresh">重新整理</string>
+    <string name="tooltip_last_page">末頁</string>
+    <string name="tooltip_select_all">全選</string>
+    <string name="tooltip_move">移動</string>
+    <string name="tooltip_sort">排序</string>
+    <string name="tooltip_filter">篩選</string>
+    <string name="tooltip_write_comment">撰寫評論</string>
+    <string name="tooltip_block_uploader">封鎖上傳者</string>
+    <string name="tooltip_retry">重試</string>
+    <string name="tooltip_remove_tag">移除標籤</string>
+    <string name="theme_color_add">新增顏色</string>
+    <string name="theme_color_restore">還原預設</string>
+    <string name="theme_color_remove">刪除顏色</string>
+    <string name="theme_color_delete">刪除%1$s</string>
+    <string name="theme_color_custom_value">自訂 %1$s</string>
+    <string name="theme_color_invalid_hex">請輸入六位顏色代碼</string>
+    <string name="list_tile_thumb_size">詳情封面大小</string>
+    <string name="drawer_panda_theme_color">哭泣熊貓適配動態配色</string>
+    <string name="image_limits">圖片配額</string>
+    <string name="image_limits_usage_hint">圖片配額用量提示</string>
+    <string name="image_limits_usage_description">如果您在 E-Hentai 網站設定的偏好圖片解像度高於 1280x，請留意：圖片配額用盡時，您只能瀏覽 1280x 圖片，偏好圖片解像度會設為 Auto。等待配額恢復或使用 GP 重設配額後，偏好設定不會自動還原，您可能會在不知情的情況下繼續瀏覽低解像度圖片。使用 GP 瀏覽或下載原圖不受影響。</string>
+    <string name="image_limits_usage_hide">關閉提示</string>
+    <string name="image_limits_usage_acknowledge">我知道了</string>
+    <string name="image_limits_usage_available">配額充足</string>
+    <string name="image_limits_usage_near">配額即將用盡</string>
+    <string name="image_limits_usage_exhausted">配額已用盡</string>
+    <string name="image_limits_restricted">圖片解像度限制為 1280x</string>
+    <string name="image_limits_normal">無限制</string>
+    <string name="image_limits_summary">已用：</string>
+    <string name="current_funds">現有資金：</string>
+    <string name="reset">重設</string>
+    <string name="reset_cost">花費 %d GP 重設</string>
+    <string name="save_progress">儲存進度</string>
+    <string name="toplist">排行榜</string>
+    <string name="action_add_tag">新增標籤</string>
+    <string name="action_copy">複製</string>
+    <string name="tag_action_search">搜尋</string>
+    <string name="tag_vote_up">贊成使用此標籤</string>
+    <string name="tag_vote_down">反對使用此標籤</string>
+
+    <string name="combined_search">組合搜尋</string>
+    <string name="combined_builder">建立搜尋組合</string>
+    <string name="combined_saved">搜尋組合</string>
+    <string name="combined_favorite_tags">收藏標籤</string>
+    <string name="combined_favorite_tag">收藏標籤</string>
+    <string name="combined_unfavorite_tag">取消收藏</string>
+    <string name="combined_tag_added">已收藏標籤</string>
+    <string name="combined_tag_removed">已取消收藏</string>
+    <string name="combined_tag_failed">無法更新標籤收藏</string>
+    <string name="combined_find_tags">搜尋標籤或命名空間</string>
+    <string name="combined_dictionary">標籤詞庫</string>
+    <string name="combined_catalog_unavailable">標籤詞庫暫時無法使用，可重試載入。</string>
+    <string name="combined_favorite_empty">在詞庫中收藏標籤，或長按畫廊詳情中的標籤。</string>
+    <string name="combined_no_tag_results">找不到符合的標籤</string>
+    <string name="combined_more_tags">顯示更多標籤</string>
+    <string name="combined_manage_tags">管理標籤收藏</string>
+    <string name="combined_import_tags">匯入標籤收藏</string>
+    <string name="combined_export_tags">匯出標籤收藏</string>
+    <string name="combined_import_result">已新增 %1$d 項，已存在 %2$d 項，異常 %3$d 項</string>
+    <string name="combined_import_failed">無法匯入此標籤收藏檔案。</string>
+    <string name="combined_export_done">已匯出標籤收藏</string>
+    <string name="combined_export_failed">無法儲存標籤收藏檔案。</string>
+    <string name="combined_remove_favorites_confirm">取消收藏所選取的 %1$d 個標籤？</string>
+    <string name="combined_use_selected">組合所選（%1$d）</string>
+    <string name="combined_new">新增搜尋組合</string>
+    <string name="combined_start_current">使用目前的搜尋條件</string>
+    <string name="combined_start_blank">新增空白組合</string>
+    <string name="combined_saved_empty">點「＋」新增搜尋組合。</string>
+    <string name="combined_help">以圖形化方式建立搜尋運算式。\n\n條件以空格分隔，一般條件須全部符合。每個備選條件前加 ~，例如 ~language:english ~language:chinese。每個排除條件前加 -。\n\n以命名空間限定標籤，例如 other:\"full color$\"。引號把多個詞合成一項，結尾的 $ 要求完全配對。通常最多 200 字元、5 項包含、10 項排除。\n\n可在運算式欄手動輸入。title:\"space story\" 只查標題。沒有前綴的 \"space story\" 在標題或標籤中查詞組。直接輸入 space 亦會搜尋兩者。tag: 可查所有命名空間的標籤，uploader: 可按上載者搜尋。</string>
+    <string name="combined_required">必須包含全部</string>
+    <string name="combined_any">至少包含一項</string>
+    <string name="combined_excluded">排除以下條件</string>
+    <string name="combined_exact">精確比對</string>
+    <string name="combined_prefix">標籤前綴</string>
+    <string name="combined_weak_exact">弱標籤精確比對</string>
+    <string name="combined_weak_prefix">弱標籤前綴</string>
+    <string name="combined_prefix_label">%1$s（前綴）</string>
+    <string name="combined_weak_label">弱標籤 %1$s</string>
+    <string name="combined_remove_condition">移除條件</string>
+    <string name="combined_expression">搜尋運算式</string>
+    <string name="combined_paste_expression">貼上搜尋運算式</string>
+    <string name="combined_copy_expression">複製搜尋運算式</string>
+    <string name="combined_error_tag_conflict">包含與排除的標籤條件衝突。</string>
+    <string name="combined_run">快速搜尋</string>
+    <string name="combined_save">儲存組合</string>
+    <string name="combined_save_copy">另存為新組合</string>
+    <string name="combined_expression_hint">輸入關鍵字或英文搜尋運算式</string>
+    <string name="combined_select_category">請至少選擇一個畫廊類別。</string>
+    <string name="combined_name">組合名稱</string>
+    <string name="combined_name_required">請輸入組合名稱。</string>
+    <string name="combined_name_taken">名稱已被使用，請換一個。</string>
+    <string name="combined_rename">重新命名</string>
+    <string name="combined_edit">編輯搜尋組合</string>
+    <string name="combined_actions">搜尋組合操作</string>
+    <string name="combined_save_conflict">無法儲存組合，請重新開啟後再試。</string>
+    <string name="combined_conflict_title">同名組合的搜尋條件不同</string>
+    <string name="combined_existing">既有組合</string>
+    <string name="combined_incoming">新的條件</string>
+    <string name="combined_replace">更新既有組合</string>
+    <string name="combined_keep_both">保留兩項</string>
+    <string name="combined_keep_existing">保留既有組合</string>
+    <string name="combined_all_galleries">全部畫廊</string>
+    <string name="combined_all_categories">全部分類</string>
+    <string name="combined_rating_summary">評分 ≥ %1$d 星</string>
+    <string name="combined_pages_summary">頁數 %1$s–%2$s</string>
+    <string name="combined_any_summary">至少一項（%1$s）</string>
+    <string name="combined_excluded_summary">排除 %1$s</string>
+    <string name="combined_or_joiner"> 或 </string>
+    <string name="combined_error_quotes">請補齊運算式中的引號。</string>
+    <string name="combined_error_empty">請為每項條件填寫內容。</string>
+    <string name="combined_error_operators">每項條件前只能用 ~ 或 -。</string>
+    <string name="combined_error_id">gid: 和 uploaduid: 需要正整數。</string>
+    <string name="combined_error_length">運算式最多 200 個字元。</string>
+    <string name="combined_error_required">標題和標籤的包含條件合計最多 5 項，包含 OR 條件。</string>
+    <string name="combined_error_excluded">名稱和標籤的排除條件最多 10 項，明確的 title: 排除詞受字元上限限制。</string>
+    <string name="combined_error_notes">comment: 和 favnote: 合計最多 10 項。</string>
+    <string name="combined_error_weak_excluded">排除條件請選擇一般標籤比對。</string>
+    <string name="combined_error_weak_qualifier">weak: 只能用於標籤或標籤命名空間。</string>
+    <string name="combined_error_weak_or">OR 區域中的條件必須統一使用弱標籤，或統一使用一般標籤。</string>
+    <string name="combined_error_weak_active">同一標籤只能選弱比對或一般比對。</string>
+    <string name="combined_error_favnote">請在收藏夾搜尋中使用 favnote:。</string>
+    <string name="combined_error_temp">臨時標籤無法依命名空間搜尋。</string>
+    <string name="combined_delete">刪除搜尋組合「%1$s」？</string>
+    <string name="spider_info_refresh">重新取得 .ehviewer</string>
+    <string name="spider_info_refresh_summary">重新取得下載畫廊的頁面指紋，用於資料復原和增量下載。</string>
+    <string name="spider_info_refresh_confirm">要連線為所有下載項目補全並更新 .ehviewer 嗎？下載項目越多，所需時間越長。</string>
+    <string name="spider_info_refresh_progress">已處理 %1$d / %2$d · 剩餘 %3$d</string>
+    <string name="spider_info_refresh_counts">完整更新 %1$d · 新建 %2$d · 部分補全 %3$d\n無法取得 %4$d · 待處理 %5$d</string>
+    <string name="spider_info_refresh_cancel">取消更新</string>
+    <string name="spider_info_refresh_cancelling">正在取消…</string>
+    <string name="spider_info_refresh_cancelled">已取消更新</string>
+    <string name="spider_info_refresh_failed">無法完成更新</string>
+    <string name="spider_info_refresh_again">再次更新</string>
+    <string name="spider_info_refresh_close">關閉</string>
+    <string name="spider_info_refresh_active">畫廊正在使用，請稍後重試。</string>
+    <string name="spider_info_refresh_directory">下載資料夾無法存取或已更改</string>
+    <string name="spider_info_refresh_identity">無法確認畫廊身分</string>
+    <string name="spider_info_refresh_request">無法存取畫廊或請求失敗</string>
+    <string name="spider_info_refresh_incomplete">僅取得部分頁面中繼資料</string>
+    <string name="spider_info_refresh_storage">無法儲存 .ehviewer</string>
+    <string name="spider_info_refresh_cache">已儲存 .ehviewer，快取更新失敗。</string>
+    <string name="incremental_download">增量下載</string>
+    <string name="incremental_pause_sources">暫停相關下載以重用已儲存的頁面</string>
+    <string name="incremental_normal">普通下載</string>
+    <string name="incremental_versions">正在分析版本…</string>
+    <string name="incremental_matching">正在比對本機圖片…</string>
+    <string name="incremental_copying">正在重用圖片 %1$d/%2$d</string>
+    <string name="incremental_summary">已重用 %1$d 張圖片 · 剩餘 %2$d 頁待下載</string>
+    <string name="incremental_no_match">可用來源中找不到相符頁面。</string>
+    <string name="incremental_cancelled">已取消準備，保留已複製的 %1$d 張圖片。</string>
+    <string name="incremental_busy">畫廊使用中。請暫停下載或關閉閱讀器後再試。</string>
+    <string name="incremental_failed">準備已停止，已儲存的頁面可用於續傳。</string>
+    <string name="incremental_run_in_background">背景執行</string>
+    <string name="incremental_preparing">正在準備下載</string>
+    <string name="incremental_step_prepare">準備</string>
+    <string name="incremental_step_preview">預覽</string>
+    <string name="incremental_step_execute">執行</string>
+    <string name="incremental_continue">繼續</string>
+    <string name="incremental_preview_existing">已有</string>
+    <string name="incremental_preview_reuse">預計重用</string>
+    <string name="incremental_preview_remaining">預計下載</string>
+    <string name="incremental_no_source">找不到可用的本機版本。</string>
+    <string name="incremental_rechecking">正在覆核重用計劃…</string>
+    <string name="incremental_task_busy">已有增量下載工作在執行。</string>
+    <string name="incremental_preview_total">總頁數 %1$d</string>
+    <string name="incremental_reuse_sources">重用來源（%1$d）</string>
+    <string name="incremental_source_needs_pause">%1$s · 暫停後可重用</string>
+    <string name="incremental_sources_already_paused">已暫停 %1$d 個來源，可在下載頁繼續。</string>
+    <string name="incremental_discovery_first">無法確認版本鏈的首個畫廊。</string>
+    <string name="incremental_discovery_gnd">無法讀取畫廊版本清單。</string>
+    <string name="incremental_discovery_partial">部分版本無法檢查，可能還有其他本機來源。</string>
+    <string name="incremental_analysis_failed">頁面資料不足，無法估算重用頁數。</string>
+    <string name="incremental_analysis_partial">部分頁面缺少指紋，可能還有更多頁面可重用。</string>
+    <string name="incremental_all_local">全部頁面已在本機，可用普通下載完成登記或封存。</string>
+    <string name="incremental_plan_changed">重用計劃已更新，請核對後繼續。</string>
+    <string name="incremental_destination_changed">目標畫廊或下載資料夾已變更，請重新開始。</string>
+    <string name="incremental_target_paused">目標下載已暫停。選擇普通下載即可繼續。</string>
+    <string name="incremental_target_finished">目標畫廊已下載完成。</string>
+    <string name="gallery_switch_to_normal">切換至普通下載</string>
+    <string name="gallery_switch_to_incremental">切換至增量下載</string>
+    <string name="version_download_missing">未加入下載清單</string>
+    <string name="version_download_incomplete">下載未完成</string>
+    <string name="version_download_unknown">下載狀態未知</string>
+    <string name="version_favorite_absent">未收藏</string>
+    <string name="version_favorite_present">已收藏</string>
+    <string name="version_favorite_unknown">收藏狀態未知</string>
+    <string name="version_combined_status">%1$s · %2$s</string>
+    <string name="version_status_hint">%1$s。長按清理。</string>
+    <string name="version_cleanup">清理此版本</string>
+    <string name="version_remove_download">移除下載項目</string>
+    <string name="version_remove_local_favorite">取消本地收藏</string>
+    <string name="version_remove_cloud_favorite">取消雲端收藏</string>
+    <string name="version_checking_favorite">正在確認收藏狀態…</string>
+    <string name="version_cleanup_success">已完成：%1$s</string>
+    <string name="version_cleanup_failure">未完成：%1$s</string>
+    <string name="version_already_downloaded">此版本已下載完成，長按可清理。</string>
+    <string name="dark_theme_follow_system">跟隨系統</string>
+</resources>
